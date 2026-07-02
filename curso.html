@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Diagnóstico de piezas | RAIZ</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="curso.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=League+Spartan:wght@100..900&display=swap" rel="stylesheet" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body class="course-detail-page">
+    <header class="course-page-header">
+     <nav class="navbar navbar--course" aria-label="Navegacion del curso">
+  <a class="brand" href="index.html#inicio" aria-label="RAIZ inicio">
+    <img src="./img/logo-raiz.png" alt="RAIZ" />
+    <span>RAIZ</span>
+  </a>
+
+  <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <ul class="nav-links" id="nav-menu">
+    <li><a href="#programa">Programa</a></li>
+    <li><a href="#profesores">Profesores</a></li>
+    <li><a href="#precios">Precios</a></li>
+    <li><a href="#inscripcion">Inscripción</a></li>
+  </ul>
+
+  <a class="nav-cta" href="index.html#inicio">Volver al inicio</a>
+</nav>
+    </header>
+
+    <main>
+      <section class="course-hero">
+        <div class="course-hero__inner">
+          <div class="course-hero__content">
+            <p class="course-eyebrow">CURSO 01</p>
+            <h1>Diagnóstico<br />de piezas</h1>
+            <p>
+              Aprendé a evaluar el estado real de una pieza. Identificá daños,
+              materiales y riesgos para definir el mejor plan de restauración.
+            </p>
+
+            <div class="course-hero__actions">
+              <a class="course-button course-button--dark" href="#inscripcion">Inscribirme al curso</a>
+              <a class="course-button course-button--outline" href="#programa">Ver programa</a>
+            </div>
+          </div>
+
+        <div class="before-after" aria-label="Comparación antes y después de una pieza restaurada">
+  <img class="before-after__image before-after__image--before" src="./img/pieza-antes.png" alt="Pieza deteriorada antes de la restauración" />
+  <img class="before-after__image before-after__image--after" src="./img/pieza-despues.png" alt="Pieza restaurada después de la intervención" />
+
+
+  <span class="before-after__divider" aria-hidden="true"></span>
+  <button
+    class="before-after__handle"
+    type="button"
+    role="slider"
+    aria-label="Comparar pieza restaurada y deteriorada"
+    aria-valuemin="0"
+    aria-valuemax="100"
+    aria-valuenow="50"
+  ></button>
+</div>
+  </div>
+
+        <div class="course-facts" aria-label="Características del curso">
+         <article class="course-fact">
+  <img class="course-fact__icon-img" src="./img/icono-modalidad.png" alt="" aria-hidden="true" />
+  <div>
+    <h3>Modalidad</h3>
+    <p>Clases virtuales</p>
+  </div>
+</article>
+
+<article class="course-fact">
+  <img class="course-fact__icon-img" src="./img/icono-clases.png" alt="" aria-hidden="true" />
+  <div>
+    <h3>Clases</h3>
+    <p>4 encuentros</p>
+  </div>
+</article>
+
+<article class="course-fact">
+  <img class="course-fact__icon-img" src="./img/icono-horario.png" alt="" aria-hidden="true" />
+  <div>
+    <h3>Horario</h3>
+    <p>Lunes 18–21 hs</p>
+  </div>
+</article>
+
+<article class="course-fact">
+  <img class="course-fact__icon-img" src="./img/icono-cupos.png" alt="" aria-hidden="true" />
+  <div>
+    <h3>Cupos</h3>
+    <p>Máx. 10 personas</p>
+  </div>
+</article>
+        </div>
+      </section>
+
+
+      <section class="course-program" id="programa">
+        <div class="course-section-head">
+          <p class="section-kicker">QUÉ VAS A APRENDER</p>
+          <h2 class="section-title">Contenidos del curso</h2>
+          <p class="section-intro">
+            Un recorrido práctico para aprender a leer una pieza antes de intervenirla.
+          </p>
+        </div>
+
+        <div class="course-topics">
+          <article> 
+            <h3>Materiales</h3>
+            <p>Reconocimiento de maderas, metales, tapizados y acabados.</p>
+          </article>
+
+          <article>
+            <h3>Daños</h3>
+            <p>Lectura de marcas, roturas, desgastes y problemas estructurales.</p>
+          </article>
+
+          <article>
+            <h3>Criterio</h3>
+            <p>Decisiones previas para intervenir sin borrar la identidad de la pieza.</p>
+          </article>
+
+          <article>
+            <h3>Registro</h3>
+            <p>Cómo documentar el estado inicial y planificar el trabajo.</p>
+          </article>
+        </div>
+
+        <div class="course-accordion">
+         <details open>
+  <summary>
+    <span>Clase 01 · Introducción al diagnóstico</span>
+    <strong>+</strong>
+  </summary>
+  <p>
+    Qué significa diagnosticar una pieza antes de intervenirla. Observación inicial,
+    registro del estado general, identificación de señales de desgaste y criterios
+    básicos para decidir cómo avanzar.
+  </p>
+</details>
+
+<details>
+  <summary>
+    <span>Clase 02 · Materiales y estructura</span>
+    <strong>+</strong>
+  </summary>
+  <p>
+    Reconocimiento de maderas, metales, tapizados, uniones y apoyos. Cómo detectar
+    zonas críticas, problemas de estabilidad, reparaciones previas y riesgos
+    estructurales.
+  </p>
+</details>
+
+<details>
+  <summary>
+    <span>Clase 03 · Daños frecuentes</span>
+    <strong>+</strong>
+  </summary>
+  <p>
+    Lectura de rayones, fisuras, humedad, faltantes, piezas flojas, deformaciones
+    y deterioros superficiales. Diferencias entre marcas de uso, daño funcional
+    y desgaste material.
+  </p>
+</details>
+
+<details>
+  <summary>
+    <span>Clase 04 · Plan de intervención</span>
+    <strong>+</strong>
+  </summary>
+  <p>
+    Cómo definir prioridades de trabajo, qué conservar, qué reparar y qué actualizar.
+    Armado de una ficha simple de diagnóstico para planificar una restauración
+    coherente con la historia de la pieza.
+  </p>
+</details>
+        </div>
+      </section>
+
+
+
+
+<section class="teacher-hover-section">
+  <div class="course-section-head">
+    <p class="section-kicker">PROFESORES</p>
+    <h2 class="section-title">Quiénes te acompañan</h2>
+    <p class="section-intro">
+      Un equipo con experiencia real en taller, diagnóstico y restauración de piezas.
+    </p>
+  </div>
+
+  <div class="teacher-hover-grid">
+    <article class="teacher-hover-card">
+      <img src="./img/profesor-martin.png" alt="Martin Lopez" />
+      <span class="teacher-hover-card__number">01</span>
+      <span class="teacher-hover-card__tag">Profesor</span>
+
+      <div class="teacher-hover-card__content">
+        <h3>Martin<br />Lopez</h3>
+        <p>Tapicería</p>
+        <small>Especialista en tapicería, diseño industrial y restauración.</small>
+        <div class="teacher-hover-card__chips">
+          <span>Director de Raíz</span>
+          <span>15 años de experiencia</span>
+        </div>
+      </div>
+
+      <span class="teacher-hover-card__button" aria-hidden="true">+</span>
+    </article>
+
+    <article class="teacher-hover-card">
+      <img src="./img/profesora-julia.png" alt="Julia Moreno" />
+      <span class="teacher-hover-card__number">02</span>
+      <span class="teacher-hover-card__tag">Profesora</span>
+
+      <div class="teacher-hover-card__content">
+        <h3>Julia<br />Moreno</h3>
+        <p>Tapicería</p>
+        <small>Especialista en textiles, costuras y terminaciones.</small>
+      </div>
+
+      <span class="teacher-hover-card__button" aria-hidden="true">+</span>
+    </article>
+
+    <article class="teacher-hover-card">
+      <img src="./img/profesora-fatima.png" alt="Fatima Perez" />
+      <span class="teacher-hover-card__number">03</span>
+      <span class="teacher-hover-card__tag">Profesora</span>
+
+      <div class="teacher-hover-card__content">
+        <h3>Fatima<br />Perez</h3>
+        <p>Diagnóstico</p>
+        <small>Lectura de materiales, daños y estructura.</small>
+      </div>
+
+      <span class="teacher-hover-card__button" aria-hidden="true">+</span>
+    </article>
+
+    <article class="teacher-hover-card">
+      <img src="./img/profesor-dario.png" alt="Dario Rodriguez" />
+      <span class="teacher-hover-card__number">04</span>
+      <span class="teacher-hover-card__tag">Profesor</span>
+
+      <div class="teacher-hover-card__content">
+        <h3>Dario<br />Castel</h3>
+        <p>Carpintería</p>
+        <small>Reparación estructural y uniones.</small>
+      </div>
+
+      <span class="teacher-hover-card__button" aria-hidden="true">+</span>
+    </article>
+
+    <article class="teacher-hover-card">
+      <img src="./img/profesor-fernando.png" alt="Fernando Gimenez" />
+      <span class="teacher-hover-card__number">05</span>
+      <span class="teacher-hover-card__tag">Profesor</span>
+
+      <div class="teacher-hover-card__content">
+        <h3>Mario<br />Lino</h3>
+        <p>Terminaciones</p>
+        <small>Acabados, protección y criterio de intervención.</small>
+      </div>
+
+      <span class="teacher-hover-card__button" aria-hidden="true">+</span>
+    </article>
+  </div>
+</section>
+
+
+
+
+
+
+<section class="course-enrollment" id="inscripcion">
+  <div class="course-enrollment__head">
+  <p class="section-kicker">CURSOS</p>
+  <h2 class="section-title course-enrollment-h1" id="course-title">Aprendé a restaurar desde la práctica</h2>
+  <p class="section-intro">
+    Un espacio para conocer materiales, herramientas y criterios de intervención trabajando sobre piezas reales.
+  </p>
+</div>
+  <div class="course-enrollment__inner course-enrollment__inner--pricing">
+    <div class="course-price-card">
+      <span class="course-price-card__label">Curso completo</span>
+      <strong>$89.000</strong>
+
+      <div class="course-price-card__details">
+        <span>Por qué elegirlo</span>
+
+        <article>
+          <h3>4 encuentros</h3>
+          <p>Clases teórico-prácticas</p>
+        </article>
+
+        <article>
+          <h3>Material complementario</h3>
+          <p>Guías, fichas y recursos de consulta</p>
+        </article>
+
+        <article>
+          <h3>Certificado de participación</h3>
+          <p>Constancia digital de asistencia y participación</p>
+        </article>
+      </div>
+
+      <a href="index.html#contacto">Inscribirme ahora</a>
+    </div>
+
+    <div class="course-enrollment__side">
+      <div class="course-benefits">
+        <h2>Qué incluye esta experiencia</h2>
+
+        <div class="course-benefits__grid">
+          <article class="course-benefit-card">
+            <img src="./img/icono-certificado.png" alt="" aria-hidden="true" />
+            <h3>Certificado</h3>
+            <p>Recibís una constancia digital de asistencia y participación.</p>
+          </article>
+
+          <article class="course-benefit-card">
+            <img src="./img/icono-material.png" alt="" aria-hidden="true" />
+            <h3>Material</h3>
+            <p>Accedé a guías de observación, fichas de diagnóstico y material de consulta.</p>
+          </article>
+
+          <article class="course-benefit-card">
+            <img src="./img/icono-taller.png" alt="" aria-hidden="true" />
+            <h3>Taller en vivo</h3>
+            <p>Cuatro encuentros teórico-prácticos con intercambio y análisis grupal.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="course-payment-block">
+        <p class="section-kicker">MEDIOS DE PAGO</p>
+
+        <div class="course-payment-grid">
+          <article class="course-payment-option">
+            <span class="course-payment-option__icon">%</span>
+            <div>
+              <p>Pago al contado</p>
+              <strong>20%</strong>
+              <span>de descuento</span>
+              <small>Precio final: $71.200</small>
+            </div>
+          </article>
+
+          <article class="course-payment-option">
+            <span class="course-payment-option__icon">x6</span>
+            <div>
+              <p>Cuotas sin interés</p>
+              <strong>cuotas</strong>
+              <span>sin interés</span>
+              <small>Cuotas de $14.800</small>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+      
+    <section class="related-courses">
+  <div class="course-section-head">
+    <p class="section-kicker">TAMBIÉN PUEDE INTERESARTE</p>
+    <h2 class="section-title">Cursos relacionados</h2>
+  </div>
+
+  <div class="related-courses__home-grid">
+    <article class="course-card">
+      <div class="course-card__media course-card__media--blue">
+        <img class="course-card__image" src="./img/curso-diagnostico.png" alt="Reparación estructural" />
+      </div>
+
+      <div class="course-card__body">
+        <h3 class="course-card__title">Reparación estructural</h3>
+        <p class="course-card__description">
+          Uniones, refuerzos, estabilidad <br>y técnicas de taller.
+        </p>
+
+        <div class="course-card__chips" aria-label="Información del curso">
+          <span>Intermedio</span>
+          <span>6 encuentros</span>
+          <span>Presencial</span>
+        </div>
+
+        <a class="course-card__button" href="#">Ver curso</a>
+      </div>
+    </article>
+
+    <article class="course-card">
+      <div class="course-card__media course-card__media--yellow">
+        <img class="course-card__image" src="./img/curso-rediseno.png" alt="Rediseño estético" />
+      </div>
+
+      <div class="course-card__body">
+        <h3 class="course-card__title">Rediseño estético</h3>
+        <p class="course-card__description">
+          Terminaciones, color, tapicería <br>y actualización visual.
+        </p>
+
+        <div class="course-card__chips" aria-label="Información del curso">
+          <span>Avanzado</span>
+          <span>5 encuentros</span>
+          <span>Online</span>
+        </div>
+
+        <a class="course-card__button" href="#">Ver curso</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="course-comparison" aria-labelledby="course-comparison-title">
+  <div class="course-section-head course-section-head--dark">
+  <p class="section-kicker">COMPARÁ LOS PROGRAMAS</p>
+  <h2 class="section-title" id="course-comparison-title">
+    Elegí el curso que mejor te acompañe
+  </h2>
+  <p class="section-intro">
+    Revisá duración, modalidad, nivel y valor de cada propuesta para encontrar el recorrido más adecuado para tu pieza o proyecto.
+  </p>
+</div>
+
+    <div class="course-comparison__table-wrap">
+      <table class="course-comparison__table">
+        <thead>
+          <tr>
+            <th></th>
+            <th>Diagnóstico de piezas</th>
+            <th>Reparación estructural</th>
+            <th>Rediseño estético</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th scope="row">Categoría</th>
+            <td>Mirada inicial</td>
+            <td>Taller técnico</td>
+            <td>Actualización visual</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Duración</th>
+            <td>4 encuentros</td>
+            <td>6 encuentros</td>
+            <td>5 encuentros</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Modalidad</th>
+            <td>Online</td>
+            <td>Presencial</td>
+            <td>Online</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Nivel</th>
+            <td>Inicial</td>
+            <td>Intermedio</td>
+            <td>Avanzado</td>
+          </tr>
+
+          <tr class="course-comparison__price-row">
+            <th scope="row">Valor</th>
+            <td>$45.000</td>
+            <td>$62.000</td>
+            <td>$58.000</td>
+          </tr>
+
+          <tr class="course-comparison__action-row">
+            <th></th>
+            <td><a href="#inscripcion">Inscribirme</a></td>
+            <td><a href="index.html#contacto">Consultar</a></td>
+            <td><a href="index.html#contacto">Consultar</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__grid">
+          <div class="site-footer__brand">
+<a class="site-footer__logo" href="index.html#inicio" aria-label="RAIZ inicio">
+  <img src="./img/logo-raiz-blanco.png" alt="RAIZ" />
+</a>
+            <p>Restauramos muebles de diseño. Recuperamos su esencia, respetamos su historia.</p>
+            <a class="site-footer__link" href="index.html#sobre-nosotros">Sobre Nosotros →</a>
+            <div class="site-footer__social">
+              <a href="#">Ig</a>
+              <a href="#">Pi</a>
+              <a href="#">Wa</a>
+            </div>
+          </div>
+
+          <div class="site-footer__column">
+            <h3>NAVEGACIÓN</h3>
+            <a href="index.html#inicio">Inicio</a>
+            <a href="index.html#sobre-nosotros">Sobre Nosotros</a>
+            <a href="index.html#proyectos">Proyectos</a>
+            <a href="index.html#cursos">Cursos</a>
+            <a href="index.html#historia">Historia del Diseño</a>
+            <a href="index.html#contacto">Contacto</a>
+          </div>
+
+          <div class="site-footer__column">
+            <h3>SERVICIOS</h3>
+            <a href="index.html#contacto">Restauración integral</a>
+            <a href="index.html#contacto">Rediseño estético</a>
+            <a href="index.html#contacto">Reparación estructural</a>
+            <a href="index.html#cursos">Cursos y workshops</a>
+          </div>
+
+          <div class="site-footer__column">
+            <h3>INFORMACIÓN</h3>
+            <a href="#">Proceso de trabajo</a>
+            <a href="#">Preguntas frecuentes</a>
+            <a href="#">Envíos y retiros</a>
+            <a href="#">Términos y condiciones</a>
+          </div>
+        </div>
+
+        <div class="site-footer__bottom">
+          <p>© 2024 Raíz · Todos los derechos reservados</p>
+          <p>Diseño y desarrollo por Raíz</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>
